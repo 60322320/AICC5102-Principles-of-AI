@@ -1,0 +1,1377 @@
+{
+  "part": "B",
+  "problem_set": "small",
+  "seed": 2,
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0,
+  "rows": [
+    {
+      "instance_id": 2,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 3,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the blue block on top of the red block\nThe unmet precondition is:\nthe red block is clear",
+      "response": "[PLAN]\nunstack the blue block from the orange block\nput down the blue block\nunstack the orange block from the red block\nstack the blue block on top of the red block\nstack the orange block on top of the blue block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 883,
+        "output_tokens": 55
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack b c)\n(put-down b)\n(unstack c a)\n(stack b a)\n(stack c b)\n",
+        "n_actions": 5,
+        "feedback": "The above plan is invalid. The following action at step 4 has an unmet precondition:\nstack the blue block on top of the red block\nThe unmet precondition is:\nthe hand is currently holding blue block",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpe2kc131c/plan.pddl\nPlan to validate:\n\nPlan size: 5\n1:\n(unstack b c)\n \n2:\n(put-down b)\n \n3:\n(unstack c a)\n \n4:\n(stack b a)\n \n5:\n(stack c b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (on c a)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear a)\n\nChecking next happening (time 4)\nPlan failed because of unsatisfied precondition in:\n(stack b a)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(stack b a) has an unsatisfied precondition at time 4\n(Set (holding b) to true)\n\n\nFailed plans:\n /tmp/tmpe2kc131c/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 4,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the blue block\nThe unmet precondition is:\nthe blue block is on the table",
+      "response": "[PLAN]\nunstack the red block from on top of the blue block\nput down the red block\npick up the red block\nstack the red block on top of the orange block\npick up the blue block\nstack the blue block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 796,
+        "output_tokens": 60
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_2648a71878"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack a b)\n(put-down a)\n(pick-up a)\n(stack a c)\n(pick-up b)\n(stack b a)\n",
+        "n_actions": 6,
+        "feedback": "The above plan is invalid. The following action at step 4 has an unmet precondition:\nstack the red block on top of the orange block\nThe unmet precondition is:\nthe orange block is clear",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmppooxo4cg/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack a b)\n \n2:\n(put-down a)\n \n3:\n(pick-up a)\n \n4:\n(stack a c)\n \n5:\n(pick-up b)\n \n6:\n(stack b a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a b)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 4)\nPlan failed because of unsatisfied precondition in:\n(stack a c)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(stack a c) has an unsatisfied precondition at time 4\n(Set (clear c) to true)\n\n\nFailed plans:\n /tmp/tmppooxo4cg/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 5,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 6,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "goal",
+      "retried": true,
+      "feedback": "The above plan is invalid. This is the unmet goal condition:\nthe orange block is on top of the red block",
+      "response": "Let's reconsider the goal: the orange block must be on top of the red block, and the blue block on top of the orange block.\n\nGiven the initial stack: red on orange on blue on table.\n\nTo get orange on red, we need to move orange onto red, which means red must be on the table and clear.\n\nHere's a corrected plan:\n\n[PLAN]\nunstack the red block from on top of the orange block\nput down the red block\nunstack the orange block from on top of the blue block\nstack the orange block on top of the red block\npick up the blue block\nstack the blue block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 994,
+        "output_tokens": 138
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack a c)\n(put-down a)\n(unstack c b)\n(stack c a)\n(pick-up b)\n(stack b c)\n",
+        "n_actions": 6,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp5v7bk6h1/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack a c)\n \n2:\n(put-down a)\n \n3:\n(unstack c b)\n \n4:\n(stack c a)\n \n5:\n(pick-up b)\n \n6:\n(stack b c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a c)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (on c b)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear b)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\n\nChecking next happening (time 5)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 6)\nDeleting (clear c)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b c)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 6 \n\nSuccessful plans:\nValue: 6\n /tmp/tmp5v7bk6h1/plan.pddl 6 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 7,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the blue block\nThe unmet precondition is:\nthe blue block is clear",
+      "response": "To pick up the blue block, it must be clear. Currently, the red block is stacked on the blue block after step 2, so the blue block is not clear. We need to adjust the plan so that the blue block is clear before picking it up.\n\nHere is the corrected plan:\n\n[PLAN]\nunstack the red block from on top of the orange block\nput down the red block\npick up the blue block\nstack the blue block on top of the orange block\npick up the red block\nstack the red block on top of the blue block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 890,
+        "output_tokens": 120
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack a c)\n(put-down a)\n(pick-up b)\n(stack b c)\n(pick-up a)\n(stack a b)\n",
+        "n_actions": 6,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpqzzgmrsf/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack a c)\n \n2:\n(put-down a)\n \n3:\n(pick-up b)\n \n4:\n(stack b c)\n \n5:\n(pick-up a)\n \n6:\n(stack a b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a c)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 4)\nDeleting (clear c)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b c)\n\nChecking next happening (time 5)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 6)\nDeleting (clear b)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a b)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 6 \n\nSuccessful plans:\nValue: 6\n /tmp/tmpqzzgmrsf/plan.pddl 6 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 8,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 9,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 1 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe red block is on the table",
+      "response": "[PLAN]\nunstack the red block from on top of the orange block\nput down the red block\npick up the orange block\nstack the orange block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 617,
+        "output_tokens": 43
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack a c)\n(put-down a)\n(pick-up c)\n(stack c a)\n",
+        "n_actions": 4,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpe4ohy_gv/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack a c)\n \n2:\n(put-down a)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a c)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 4 \n\nSuccessful plans:\nValue: 4\n /tmp/tmpe4ohy_gv/plan.pddl 4 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 10,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 11,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 12,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 13,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 14,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 15,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 16,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 17,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 2 has unmet preconditions:\nstack the red block on top of the blue block\nThe unmet preconditions are:\nthe blue block is clear and the hand is currently holding red block",
+      "response": "[PLAN]\npick up the red block\nstack the red block on top of the blue block\npick up the orange block\nstack the orange block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 714,
+        "output_tokens": 41
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(pick-up a)\n(stack a b)\n(pick-up c)\n(stack c a)\n",
+        "n_actions": 4,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpetprz_5p/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(pick-up a)\n \n2:\n(stack a b)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 2)\nDeleting (clear b)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a b)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 4 \n\nSuccessful plans:\nValue: 4\n /tmp/tmpetprz_5p/plan.pddl 4 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 18,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 1 has an unmet precondition:\npick up the orange block\nThe unmet precondition is:\nthe orange block is on the table",
+      "response": "[PLAN]\nunstack the orange block from on top of the blue block\nput down the orange block\npick up the red block\nput down the red block\npick up the orange block\nstack the orange block on top of the blue block\npick up the red block\nstack the red block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 724,
+        "output_tokens": 72
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack c b)\n(put-down c)\n(pick-up a)\n(put-down a)\n(pick-up c)\n(stack c b)\n(pick-up a)\n(stack a c)\n",
+        "n_actions": 8,
+        "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe red block is clear",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpk0o9q_26/plan.pddl\nPlan to validate:\n\nPlan size: 8\n1:\n(unstack c b)\n \n2:\n(put-down c)\n \n3:\n(pick-up a)\n \n4:\n(put-down a)\n \n5:\n(pick-up c)\n \n6:\n(stack c b)\n \n7:\n(pick-up a)\n \n8:\n(stack a c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on c b)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 3)\nPlan failed because of unsatisfied precondition in:\n(pick-up a)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(pick-up a) has an unsatisfied precondition at time 3\n(Set (clear a) to true)\n\n\nFailed plans:\n /tmp/tmpk0o9q_26/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 19,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "goal",
+      "retried": true,
+      "feedback": "The above plan is invalid. This is the unmet goal condition:\nthe blue block is on top of the red block",
+      "response": "Let's reconsider the goal: blue block on top of red block, red block on top of orange block.\n\nInitial:\n- red on blue\n- blue on table\n- orange on table\n- red clear\n- orange clear\n- hand empty\n\nWe want:\norange (bottom) -> red (middle) -> blue (top)\n\nSince blue must be on top of red, and red on top of orange, we need to rearrange the blocks accordingly.\n\nPlan:\n\n1. Unstack red from blue (hand empty, red clear)\n2. Put down red (hand holding red)\n3. Pick up orange (orange clear on table)\n4. Stack orange on blue (blue clear on table)\n5. Pick up red (red clear on table)\n6. Stack red on orange\n\nNow blue is on table, orange on blue, red on orange, but we want blue on red.\n\nSo this is not correct.\n\nAlternative approach:\n\nWe want blue on red, red on orange.\n\nCurrently red on blue.\n\nSo:\n\n1. Unstack red from blue (hand empty)\n2. Put down red (hand holding red)\n3. Pick up blue (blue clear on table)\n4. Stack blue on red (red clear on table)\n5. Pick up orange (orange clear on table)\n6. Stack orange on blue\n\nNow stack is orange on blue on red, which is not the goal.\n\nGoal is blue on red on orange.\n\nTry:\n\n1. Pick up orange (orange clear on table)\n2. Stack orange on blue (blue clear on table)\n3. Unstack red from blue (hand empty)\n4. Stack red on orange (orange clear)\n5. Put down red\n\nNo, can't put down red while holding it.\n\nBetter:\n\n1. Unstack red from blue (hand empty)\n2. Put down red (hand holding red)\n3. Pick up orange (orange clear)\n4. Stack orange on blue (blue clear)\n5. Pick up red (red clear)\n6. Stack red on orange\n\nAgain, blue is on table, orange on blue, red on orange.\n\nGoal is blue on red on orange.\n\nSo we need to get blue on red.\n\nTry:\n\n1. Unstack red from blue (hand empty)\n2. Put down red (hand holding red)\n3. Pick up blue (blue clear)\n4. Stack blue on red (red clear)\n5. Pick up orange (orange clear)\n6. Stack orange on blue\n\nNow stack is orange on blue on red, not goal.\n\nTry:\n\n1. Pick up orange (orange clear)\n2. Stack orange on blue (blue clear)\n3. Unstack red from blue (hand empty)\n4. Stack red on orange (orange clear)\n5. Pick up blue (blue clear)\n6. Stack blue on red\n\nNow stack is blue on red on orange, which is the goal.\n\nActions:\n\n- pick up orange\n- stack orange on blue\n- unstack red from blue\n- stack red on orange\n- pick up blue\n- stack blue on red\n\n[PLAN]\npick up orange\nstack orange on blue\nunstack red from blue\nstack red on orange\npick up blue\nstack blue on red\n[PLAN END]",
+      "usage": {
+        "input_tokens": 936,
+        "output_tokens": 658
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(pick-up c)\n(stack c b)\n(unstack a b)\n(stack a c)\n(pick-up b)\n(stack b a)\n",
+        "n_actions": 6,
+        "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the orange block on top of the blue block\nThe unmet precondition is:\nthe blue block is clear",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpuptn6emo/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(pick-up c)\n \n2:\n(stack c b)\n \n3:\n(unstack a b)\n \n4:\n(stack a c)\n \n5:\n(pick-up b)\n \n6:\n(stack b a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 2)\nPlan failed because of unsatisfied precondition in:\n(stack c b)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(stack c b) has an unsatisfied precondition at time 2\n(Set (clear b) to true)\n\n\nFailed plans:\n /tmp/tmpuptn6emo/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 20,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 21,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 22,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 23,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 24,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the blue block\nThe unmet precondition is:\nthe blue block is clear",
+      "response": "[PLAN]\npick up the blue block\nstack the blue block on top of the orange block\npick up the red block\nstack the red block on top of the blue block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 664,
+        "output_tokens": 41
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(pick-up b)\n(stack b c)\n(pick-up a)\n(stack a b)\n",
+        "n_actions": 4,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp_ile4x7t/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(pick-up b)\n \n2:\n(stack b c)\n \n3:\n(pick-up a)\n \n4:\n(stack a b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 2)\nDeleting (clear c)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b c)\n\nChecking next happening (time 3)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 4)\nDeleting (clear b)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a b)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 4 \n\nSuccessful plans:\nValue: 4\n /tmp/tmp_ile4x7t/plan.pddl 4 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 25,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 26,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 27,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 28,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 29,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 30,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 31,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 32,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 4 has unmet preconditions:\nstack the blue block on top of the red block\nThe unmet preconditions are:\nthe red block is clear and the hand is currently holding blue block",
+      "response": "Let's carefully check the preconditions and the state at each step.\n\nInitial state:\n- blue block is on top of orange block\n- red block is on the table and clear\n- blue block is clear\n- orange block is not clear (because blue is on top)\n- hand is empty\n\nGoal:\n- blue block on top of red block\n- orange block on top of blue block\n\nWe want the stack: red (bottom), blue (middle), orange (top).\n\n---\n\nStep-by-step plan:\n\n1. unstack blue from orange (hand holds blue, orange becomes clear)  \n2. put down blue (blue on table, clear, hand empty)  \n3. pick up red (red is clear, on table, hand empty)  \n4. put down red (red is already on table, but we need to stack blue on red, so we need red to be clear)  \n   Actually, red is already on table and clear, so no need to put down again. So skip this step.\n\n4. pick up blue (blue is clear on table, hand empty)  \n5. stack blue on red (red is clear, hand holds blue)  \n6. pick up orange (orange is clear on table, hand empty)  \n7. stack orange on blue (blue is clear, hand holds orange)\n\n---\n\nSo the corrected plan is:\n\n[PLAN]  \nunstack the blue block from on top of the orange block  \nput down the blue block  \npick up the blue block  \nstack the blue block on top of the red block  \npick up the orange block  \nstack the orange block on top of the blue block  \n[PLAN END]",
+      "usage": {
+        "input_tokens": 1179,
+        "output_tokens": 338
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack b c)\n(put-down b)\n(pick-up b)\n(stack b a)\n(pick-up c)\n(stack c b)\n",
+        "n_actions": 6,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpsfb5mkd5/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack b c)\n \n2:\n(put-down b)\n \n3:\n(pick-up b)\n \n4:\n(stack b a)\n \n5:\n(pick-up c)\n \n6:\n(stack c b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b a)\n\nChecking next happening (time 5)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 6)\nDeleting (clear b)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c b)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 6 \n\nSuccessful plans:\nValue: 6\n /tmp/tmpsfb5mkd5/plan.pddl 6 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 33,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 34,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 35,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 36,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 37,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the blue block on top of the red block\nThe unmet precondition is:\nthe hand is currently holding blue block",
+      "response": "[PLAN]\nunstack the orange block from on top of the red block\nput down the orange block\npick up the blue block\nstack the blue block on top of the red block\npick up the orange block\nstack the orange block on top of the blue block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 641,
+        "output_tokens": 60
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack c a)\n(put-down c)\n(pick-up b)\n(stack b a)\n(pick-up c)\n(stack c b)\n",
+        "n_actions": 6,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp4cfobaki/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack c a)\n \n2:\n(put-down c)\n \n3:\n(pick-up b)\n \n4:\n(stack b a)\n \n5:\n(pick-up c)\n \n6:\n(stack c b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on c a)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear a)\n\nChecking next happening (time 2)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 3)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b a)\n\nChecking next happening (time 5)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 6)\nDeleting (clear b)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c b)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 6 \n\nSuccessful plans:\nValue: 6\n /tmp/tmp4cfobaki/plan.pddl 6 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 38,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 39,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 40,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 41,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 42,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 1 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe red block is on the table",
+      "response": "[PLAN]\nunstack the red block from on top of the blue block\nput down the red block\npick up the orange block\nstack the orange block on top of the blue block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 623,
+        "output_tokens": 43
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_2648a71878"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack a b)\n(put-down a)\n(pick-up c)\n(stack c b)\n",
+        "n_actions": 4,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpqtgydgu1/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack a b)\n \n2:\n(put-down a)\n \n3:\n(pick-up c)\n \n4:\n(stack c b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a b)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear b)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c b)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 4 \n\nSuccessful plans:\nValue: 4\n /tmp/tmpqtgydgu1/plan.pddl 4 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 43,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 44,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 45,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 46,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 47,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 48,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 3 has unmet preconditions:\nunstack the red block from on top of the blue block\nThe unmet preconditions are:\nthe red block is clear and the red block is on top of the blue block",
+      "response": "[PLAN]\nunstack the blue block from on top of the orange block\nput down the blue block\npick up the red block\nstack the red block on top of the blue block\nstack the blue block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 659,
+        "output_tokens": 54
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack b c)\n(put-down b)\n(pick-up a)\n(stack a b)\n(stack b c)\n",
+        "n_actions": 5,
+        "feedback": "The above plan is invalid. The following action at step 5 has an unmet precondition:\nstack the blue block on top of the orange block\nThe unmet precondition is:\nthe hand is currently holding blue block",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmph2q8rkgy/plan.pddl\nPlan to validate:\n\nPlan size: 5\n1:\n(unstack b c)\n \n2:\n(put-down b)\n \n3:\n(pick-up a)\n \n4:\n(stack a b)\n \n5:\n(stack b c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 4)\nDeleting (clear b)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a b)\n\nChecking next happening (time 5)\nPlan failed because of unsatisfied precondition in:\n(stack b c)\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(stack b c) has an unsatisfied precondition at time 5\n(Set (holding b) to true)\n\n\nFailed plans:\n /tmp/tmph2q8rkgy/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 49,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 50,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 51,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 9 has an unmet precondition:\npick up the blue block\nThe unmet precondition is:\nthe blue block is clear",
+      "response": "Let's reconsider the problem carefully.\n\nInitial stack: Blue (bottom), Red (middle), Orange (top).\n\nGoal: Red on top of Orange, Blue on top of Red.\n\nWe want to rearrange the blocks so that the order from bottom to top is Orange, Red, Blue.\n\nSince blue is currently at the bottom and has red and orange on top, blue is not clear.\n\nTo pick up blue, it must be clear, so we need to remove the blocks on top first.\n\nHere's a corrected plan:\n\n1. Unstack orange from red (orange is clear).\n2. Put down orange (on table).\n3. Unstack red from blue (red is clear now).\n4. Put down red (on table).\n5. Pick up orange (on table, clear).\n6. Stack orange on blue (blue is clear).\n7. Pick up red (on table, clear).\n8. Stack red on orange (orange is clear).\n9. Pick up blue (on table, clear).\n10. Stack blue on red (red is clear).\n\nWait, step 9 again tries to pick up blue, but blue is now at the bottom with orange on top, so blue is not clear.\n\nTherefore, step 9 is invalid.\n\nWe need to avoid picking up blue after stacking orange on blue.\n\nAlternative approach:\n\nAfter putting down orange and red, pick up red and stack on orange, then pick up blue and stack on red.\n\nBut blue is on the table and orange is on blue, so blue is not clear.\n\nTherefore, we need to put blue on the table clear, so no blocks on top.\n\nSo, we need to put orange and red somewhere else temporarily.\n\nTry this plan:\n\n1. Unstack orange from red (orange clear).\n2. Put down orange.\n3. Unstack red from blue (red clear).\n4. Pick up orange.\n5. Stack orange on table (put down orange).\n6. Pick up red.\n7. Stack red on orange.\n8. Pick up blue.\n9. Put down blue.\n\nBut blue is on table and has no blocks on top, so blue is clear.\n\nWait, blue is on table, no blocks on top, so blue is clear.\n\nSo step 8 pick up blue is valid.\n\nThen stack blue on red.\n\nSo final plan:\n\n1. Unstack orange from red\n2. Put down orange\n3. Unstack red from blue\n4. Put down red\n5. Pick up orange\n6. Stack orange on blue\n7. Pick up red\n8. Stack red on orange\n9. Pick up blue\n10. Stack blue on red\n\nBut again, step 6 stack orange on blue makes blue not clear.\n\nThen step 9 pick up blue is invalid.\n\nSo we cannot pick up blue after stacking orange on blue.\n\nAlternative plan:\n\nAfter unstacking orange and red, put down orange and red on table.\n\nThen pick up blue and stack on red.\n\nBut blue is on table, red is on table, blue is clear.\n\nSo pick up blue is valid.\n\nStack blue on red.\n\nThen pick up red and stack on orange.\n\nBut orange is on table.\n\nThen pick up orange and stack on table? No, orange is on table.\n\nGoal is red on orange, blue on red.\n\nSo blue on red, red on orange.\n\nSo blue is top, red middle, orange bottom.\n\nSo we need to build from bottom up.\n\nSo:\n\n1. Unstack orange from red (orange clear).\n2. Put down orange.\n3. Unstack red from blue (red clear).\n4. Put down red.\n5. Pick up orange.\n6. Stack orange on table (already on table).\n7. Pick up red.\n8. Stack red on orange.\n9. Pick up blue.\n10. Stack blue on red.\n\nBut blue is on table, with no blocks on top, so blue is clear.\n\nSo step 9 pick up blue is valid.\n\nThis plan is valid.\n\nTherefore, the corrected plan is:\n\n[PLAN]\nunstack the orange block from on top of the red block\nput down the orange block\nunstack the red block from on top of the blue block\nput down the red block\npick up the orange block\nstack the orange block on the table\npick up the red block\nstack the red block on top of the orange block\npick up the blue block\nstack the blue block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 1010,
+        "output_tokens": 907
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack c a)\n(put-down c)\n(unstack a b)\n(put-down a)\n(pick-up c)\n(pick-up a)\n(stack a c)\n(pick-up b)\n(stack b a)\n",
+        "n_actions": 9,
+        "feedback": "The above plan is invalid. The following action at step 6 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe hand is empty",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpyvty6xy4/plan.pddl\nPlan to validate:\n\nPlan size: 9\n1:\n(unstack c a)\n \n2:\n(put-down c)\n \n3:\n(unstack a b)\n \n4:\n(put-down a)\n \n5:\n(pick-up c)\n \n6:\n(pick-up a)\n \n7:\n(stack a c)\n \n8:\n(pick-up b)\n \n9:\n(stack b a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on c a)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear a)\n\nChecking next happening (time 2)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 3)\nDeleting (on a b)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear b)\n\nChecking next happening (time 4)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 5)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 6)\nPlan failed because of unsatisfied precondition in:\n(pick-up a)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(pick-up a) has an unsatisfied precondition at time 6\n(Set (handempty) to true)\n\n\nFailed plans:\n /tmp/tmpyvty6xy4/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 52,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 53,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 54,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 55,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 56,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 57,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 4 has an unmet precondition:\nstack the blue block on top of the orange block\nThe unmet precondition is:\nthe hand is currently holding blue block",
+      "response": "[PLAN]\nunstack the blue block from on top of the red block\nstack the blue block on top of the orange block\nunstack the red block from on top of the orange block\nstack the red block on top of the blue block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 673,
+        "output_tokens": 55
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack b a)\n(stack b c)\n(unstack a c)\n(stack a b)\n",
+        "n_actions": 4,
+        "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the blue block on top of the orange block\nThe unmet precondition is:\nthe orange block is clear",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpzkw0pd3v/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack b a)\n \n2:\n(stack b c)\n \n3:\n(unstack a c)\n \n4:\n(stack a b)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b a)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear a)\n\nChecking next happening (time 2)\nPlan failed because of unsatisfied precondition in:\n(stack b c)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(stack b c) has an unsatisfied precondition at time 2\n(Set (clear c) to true)\n\n\nFailed plans:\n /tmp/tmpzkw0pd3v/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 58,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the orange block on top of the red block\nThe unmet precondition is:\nthe red block is clear",
+      "response": "Given the initial conditions:\n\n- Blue block is on top of red block.\n- Red block is on the table.\n- Blue block is clear.\n- Orange block is clear and on the table.\n- Hand is empty.\n\nGoal: orange block is on top of red block.\n\nProblem: red block is not clear because blue block is on top of it.\n\nTherefore, to stack orange on red, red must be clear.\n\nSo, first, we need to remove the blue block from on top of red.\n\nPlan:\n\n- Unstack blue block from red block (hand empty, blue block clear, blue on red).\n- Put down blue block (hand holding blue).\n- Pick up orange block (orange is clear and on table).\n- Stack orange block on red block (red is now clear).\n- Pick up blue block (blue is clear and on table).\n- Put down blue block (or stack somewhere else if needed).\n\nBut the goal only requires orange on red, so after stacking orange on red, the blue block can be put down on the table.\n\nHere's the plan:\n\n[PLAN]\nunstack the blue block from on top of the red block\nput down the blue block\npick up the orange block\nstack the orange block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 791,
+        "output_tokens": 259
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack b a)\n(put-down b)\n(pick-up c)\n(stack c a)\n",
+        "n_actions": 4,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp34zf5c77/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack b a)\n \n2:\n(put-down b)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b a)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear a)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 4 \n\nSuccessful plans:\nValue: 4\n /tmp/tmp34zf5c77/plan.pddl 4 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 59,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 60,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 61,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 62,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 63,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 64,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 65,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 66,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 5 has unmet preconditions:\nunstack the red block from on top of the blue block\nThe unmet preconditions are:\nthe red block is clear and the red block is on top of the blue block",
+      "response": "[PLAN]\nunstack the red block from on top of the blue block\nput down the red block\nunstack the blue block from on top of the orange block\nput down the blue block\npick up the red block\nstack the red block on top of the orange block\npick up the blue block\nstack the blue block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 1384,
+        "output_tokens": 79
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack a b)\n(put-down a)\n(unstack b c)\n(put-down b)\n(pick-up a)\n(stack a c)\n(pick-up b)\n(stack b a)\n",
+        "n_actions": 8,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpme6gne1l/plan.pddl\nPlan to validate:\n\nPlan size: 8\n1:\n(unstack a b)\n \n2:\n(put-down a)\n \n3:\n(unstack b c)\n \n4:\n(put-down b)\n \n5:\n(pick-up a)\n \n6:\n(stack a c)\n \n7:\n(pick-up b)\n \n8:\n(stack b a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a b)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 4)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 5)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 6)\nDeleting (clear c)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a c)\n\nChecking next happening (time 7)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 8)\nDeleting (clear a)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b a)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 8 \n\nSuccessful plans:\nValue: 8\n /tmp/tmpme6gne1l/plan.pddl 8 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 67,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 68,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 69,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the orange block on top of the red block\nThe unmet precondition is:\nthe hand is currently holding orange block",
+      "response": "[PLAN]\nunstack the blue block from on top of the orange block\nput down the blue block\npick up the orange block\nstack the orange block on top of the red block\npick up the blue block\nstack the blue block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 923,
+        "output_tokens": 60
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack b c)\n(put-down b)\n(pick-up c)\n(stack c a)\n(pick-up b)\n(stack b c)\n",
+        "n_actions": 6,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp8czfys4_/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack b c)\n \n2:\n(put-down b)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n5:\n(pick-up b)\n \n6:\n(stack b c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\n\nChecking next happening (time 5)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 6)\nDeleting (clear c)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b c)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 6 \n\nSuccessful plans:\nValue: 6\n /tmp/tmp8czfys4_/plan.pddl 6 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 70,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 71,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 72,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 73,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 74,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 1 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe red block is on the table",
+      "response": "[PLAN]\nunstack the red block from on top of the orange block\nput down the red block\npick up the orange block\nstack the orange block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 609,
+        "output_tokens": 43
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack a c)\n(put-down a)\n(pick-up c)\n(stack c a)\n",
+        "n_actions": 4,
+        "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the orange block\nThe unmet precondition is:\nthe orange block is on the table",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpgppny5_y/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack a c)\n \n2:\n(put-down a)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a c)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nPlan failed because of unsatisfied precondition in:\n(pick-up c)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(pick-up c) has an unsatisfied precondition at time 3\n(Set (ontable c) to true)\n\n\nFailed plans:\n /tmp/tmpgppny5_y/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 75,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 5 has an unmet precondition:\npick up the blue block\nThe unmet precondition is:\nthe blue block is clear",
+      "response": "[PLAN]\nunstack the red block from on top of the blue block\nput down the red block\npick up the orange block\nstack the orange block on top of the red block\npick up the blue block\nstack the blue block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 663,
+        "output_tokens": 60
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "goal",
+        "plan": "(unstack a b)\n(put-down a)\n(pick-up c)\n(stack c a)\n(pick-up b)\n(stack b c)\n",
+        "n_actions": 6,
+        "feedback": "The above plan is invalid. These are the unmet goal conditions:\nthe blue block is on top of the red block and the orange block is on top of the blue block",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpnz5rdc3l/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack a b)\n \n2:\n(put-down a)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n5:\n(pick-up b)\n \n6:\n(stack b c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on a b)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\n\nChecking next happening (time 5)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 6)\nDeleting (clear c)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b c)\nPlan executed successfully - checking goal\nGoal not satisfied\nPlan invalid\n\nPlan Repair Advice:\n\nThe goal is not satisfied\n(Follow each of:\n    (Set (on b a) to true)\n    and (Set (on c b) to true)\n)\n\n\nFailed plans:\n /tmp/tmpnz5rdc3l/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 76,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 77,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 78,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 79,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe red block is clear",
+      "response": "[PLAN]\nunstack the blue block from on top of the orange block\nput down the blue block\nunstack the orange block from on top of the red block\nput down the orange block\npick up the red block\nstack the red block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 644,
+        "output_tokens": 62
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack b c)\n(put-down b)\n(unstack c a)\n(put-down c)\n(pick-up a)\n(stack a c)\n",
+        "n_actions": 6,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpfjqhfp2n/plan.pddl\nPlan to validate:\n\nPlan size: 6\n1:\n(unstack b c)\n \n2:\n(put-down b)\n \n3:\n(unstack c a)\n \n4:\n(put-down c)\n \n5:\n(pick-up a)\n \n6:\n(stack a c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (on c a)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear a)\n\nChecking next happening (time 4)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 5)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 6)\nDeleting (clear c)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a c)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 6 \n\nSuccessful plans:\nValue: 6\n /tmp/tmpfjqhfp2n/plan.pddl 6 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 80,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 81,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 82,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 83,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 84,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 85,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 86,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 87,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 88,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 89,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 90,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 91,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 1 has an unmet precondition:\npick up the blue block\nThe unmet precondition is:\nthe blue block is on the table",
+      "response": "[PLAN]\nunstack the blue block from on top of the orange block\nput down the blue block\npick up the orange block\nstack the orange block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 643,
+        "output_tokens": 43
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack b c)\n(put-down b)\n(pick-up c)\n(stack c a)\n",
+        "n_actions": 4,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp8q36x5cy/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack b c)\n \n2:\n(put-down b)\n \n3:\n(pick-up c)\n \n4:\n(stack c a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on b c)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear c)\n\nChecking next happening (time 2)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 3)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 4)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 4 \n\nSuccessful plans:\nValue: 4\n /tmp/tmp8q36x5cy/plan.pddl 4 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 92,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 93,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 94,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 95,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 96,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 97,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 4 has an unmet precondition:\nstack the orange block on top of the red block\nThe unmet precondition is:\nthe hand is currently holding orange block",
+      "response": "[PLAN]\nunstack the orange block from on top of the blue block\nput down the orange block\nunstack the blue block from on top of the red block\nput down the blue block\npick up the orange block\nstack the orange block on top of the red block\npick up the blue block\nstack the blue block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 646,
+        "output_tokens": 79
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack c b)\n(put-down c)\n(unstack b a)\n(put-down b)\n(pick-up c)\n(stack c a)\n(pick-up b)\n(stack b c)\n",
+        "n_actions": 8,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp4nnp83iy/plan.pddl\nPlan to validate:\n\nPlan size: 8\n1:\n(unstack c b)\n \n2:\n(put-down c)\n \n3:\n(unstack b a)\n \n4:\n(put-down b)\n \n5:\n(pick-up c)\n \n6:\n(stack c a)\n \n7:\n(pick-up b)\n \n8:\n(stack b c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on c b)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 3)\nDeleting (on b a)\nDeleting (clear b)\nDeleting (handempty)\nAdding (holding b)\nAdding (clear a)\n\nChecking next happening (time 4)\nDeleting (holding b)\nAdding (clear b)\nAdding (handempty)\nAdding (ontable b)\n\nChecking next happening (time 5)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 6)\nDeleting (clear a)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c a)\n\nChecking next happening (time 7)\nDeleting (clear b)\nDeleting (ontable b)\nDeleting (handempty)\nAdding (holding b)\n\nChecking next happening (time 8)\nDeleting (clear c)\nDeleting (holding b)\nAdding (handempty)\nAdding (clear b)\nAdding (on b c)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 8 \n\nSuccessful plans:\nValue: 8\n /tmp/tmp4nnp83iy/plan.pddl 8 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 98,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "no_plan",
+      "first_failure_type": "no_plan",
+      "retried": true,
+      "feedback": "Your plan could not be read: no valid actions were found. Use the action wording from the problem description, for example 'unstack the red block from on top of the blue block'.",
+      "response": "[PLAN]\nunstack the orange block from on top of the blue block\nput down the orange block\npick up the red block\nstack the red block on top of the blue block\nput down the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 806,
+        "output_tokens": 49
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_a81b45480e"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack c b)\n(put-down c)\n(pick-up a)\n(stack a b)\n(put-down a)\n",
+        "n_actions": 5,
+        "feedback": "The above plan is invalid. The following action at step 3 has an unmet precondition:\npick up the red block\nThe unmet precondition is:\nthe red block is clear",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmp2th_big7/plan.pddl\nPlan to validate:\n\nPlan size: 5\n1:\n(unstack c b)\n \n2:\n(put-down c)\n \n3:\n(pick-up a)\n \n4:\n(stack a b)\n \n5:\n(put-down a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on c b)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear b)\n\nChecking next happening (time 2)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 3)\nPlan failed because of unsatisfied precondition in:\n(pick-up a)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(pick-up a) has an unsatisfied precondition at time 3\n(Set (clear a) to true)\n\n\nFailed plans:\n /tmp/tmp2th_big7/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    },
+    {
+      "instance_id": 99,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 4 has an unmet precondition:\nstack the orange block on top of the blue block\nThe unmet precondition is:\nthe hand is currently holding orange block",
+      "response": "[PLAN]\nunstack the orange block from on top of the red block\nput down the orange block\nunstack the red block from on top of the blue block\nput down the red block\npick up the orange block\nstack the orange block on top of the blue block\npick up the red block\nstack the red block on top of the orange block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 820,
+        "output_tokens": 79
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "valid",
+        "failure_type": null,
+        "plan": "(unstack c a)\n(put-down c)\n(unstack a b)\n(put-down a)\n(pick-up c)\n(stack c b)\n(pick-up a)\n(stack a c)\n",
+        "n_actions": 8,
+        "feedback": null,
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmpuzf74ydq/plan.pddl\nPlan to validate:\n\nPlan size: 8\n1:\n(unstack c a)\n \n2:\n(put-down c)\n \n3:\n(unstack a b)\n \n4:\n(put-down a)\n \n5:\n(pick-up c)\n \n6:\n(stack c b)\n \n7:\n(pick-up a)\n \n8:\n(stack a c)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nDeleting (on c a)\nDeleting (clear c)\nDeleting (handempty)\nAdding (holding c)\nAdding (clear a)\n\nChecking next happening (time 2)\nDeleting (holding c)\nAdding (clear c)\nAdding (handempty)\nAdding (ontable c)\n\nChecking next happening (time 3)\nDeleting (on a b)\nDeleting (clear a)\nDeleting (handempty)\nAdding (holding a)\nAdding (clear b)\n\nChecking next happening (time 4)\nDeleting (holding a)\nAdding (clear a)\nAdding (handempty)\nAdding (ontable a)\n\nChecking next happening (time 5)\nDeleting (clear c)\nDeleting (ontable c)\nDeleting (handempty)\nAdding (holding c)\n\nChecking next happening (time 6)\nDeleting (clear b)\nDeleting (holding c)\nAdding (handempty)\nAdding (clear c)\nAdding (on c b)\n\nChecking next happening (time 7)\nDeleting (clear a)\nDeleting (ontable a)\nDeleting (handempty)\nAdding (holding a)\n\nChecking next happening (time 8)\nDeleting (clear c)\nDeleting (holding a)\nAdding (handempty)\nAdding (clear a)\nAdding (on a c)\nPlan executed successfully - checking goal\nPlan valid\nFinal value: 8 \n\nSuccessful plans:\nValue: 8\n /tmp/tmpuzf74ydq/plan.pddl 8 \n\n"
+      },
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 100,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "valid",
+      "first_failure_type": null,
+      "retried": false,
+      "final_status": "valid"
+    },
+    {
+      "instance_id": 101,
+      "condition": "B",
+      "seed": 2,
+      "first_status": "rejected",
+      "first_failure_type": "precondition",
+      "retried": true,
+      "feedback": "The above plan is invalid. The following action at step 2 has an unmet precondition:\nstack the blue block on top of the red block\nThe unmet precondition is:\nthe red block is clear",
+      "response": "Given that the red block is not clear (because the orange block is on top of it), we need to clear the red block before stacking the blue block on it.\n\nPlan:\n\n1. Unstack the orange block from on top of the red block (hand holds orange)\n2. Put down the orange block on the table (hand empty)\n3. Unstack the blue block from on top of the orange block (hand holds blue)\n4. Stack the blue block on top of the red block (hand empty)\n\n[PLAN]\nunstack the orange block from on top of the red block\nput down the orange block\nunstack the blue block from on top of the orange block\nstack the blue block on top of the red block\n[PLAN END]",
+      "usage": {
+        "input_tokens": 742,
+        "output_tokens": 154
+      },
+      "meta": {
+        "model_returned": "gpt-4.1-mini-2025-04-14",
+        "system_fingerprint": "fp_f520c192d2"
+      },
+      "check": {
+        "status": "rejected",
+        "failure_type": "precondition",
+        "plan": "(unstack c a)\n(put-down c)\n(unstack b c)\n(stack b a)\n",
+        "n_actions": 4,
+        "feedback": "The above plan is invalid. The following action at step 1 has an unmet precondition:\nunstack the orange block from on top of the red block\nThe unmet precondition is:\nthe orange block is clear",
+        "val_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nChecking plan: /tmp/tmph4j266m1/plan.pddl\nPlan to validate:\n\nPlan size: 4\n1:\n(unstack c a)\n \n2:\n(put-down c)\n \n3:\n(unstack b c)\n \n4:\n(stack b a)\n \n\nPlan Validation details\n-----------------------\n\nChecking next happening (time 1)\nPlan failed because of unsatisfied precondition in:\n(unstack c a)\n\n\nPlan failed to execute\n\nPlan Repair Advice:\n\n(unstack c a) has an unsatisfied precondition at time 1\n(Set (clear c) to true)\n\n\nFailed plans:\n /tmp/tmph4j266m1/plan.pddl \n"
+      },
+      "final_status": "rejected"
+    }
+  ]
+}

@@ -1,0 +1,2511 @@
+{
+  "summary": {
+    "label": "4-5 blocks",
+    "n": 500,
+    "authors_valid": 157,
+    "our_valid": 157,
+    "agreement": 500
+  },
+  "rows": [
+    {
+      "instance_id": 2,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 3,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 4,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 5,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 6,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 7,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 8,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 9,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 10,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 11,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 12,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 13,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 14,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 15,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 16,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 17,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 18,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 19,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 20,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 21,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 22,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 23,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 24,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 25,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 26,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 27,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 28,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 29,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 30,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 31,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 32,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 33,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 34,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 35,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 36,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 37,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 38,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 39,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 40,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 41,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 42,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 43,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 44,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 45,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 46,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 47,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 48,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 49,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 50,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 51,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 52,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 53,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 54,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 55,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 56,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 57,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 58,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 59,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 60,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 61,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 62,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 63,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 64,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 65,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 66,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 67,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 68,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 69,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 70,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 71,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 72,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 73,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 74,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 75,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 76,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 77,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 78,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 79,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 80,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 81,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 82,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 83,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 84,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 85,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 86,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 87,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 88,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 89,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 90,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 91,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 92,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 93,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 94,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 95,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 96,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 97,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 98,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 99,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 100,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 101,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 102,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 103,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 104,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 105,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 106,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 107,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 108,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 109,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 110,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 111,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 112,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 113,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 114,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 115,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 116,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 117,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 118,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 119,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 120,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 121,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 122,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 123,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 124,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 125,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 126,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 127,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 128,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 129,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 130,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 131,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 132,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 133,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 134,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 135,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 136,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 137,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 138,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 139,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 140,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 141,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 142,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 143,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 144,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 145,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 146,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 147,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 148,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 149,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 150,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 151,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 152,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 153,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 154,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 155,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 156,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 157,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 158,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 159,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 160,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 161,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 162,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 163,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 164,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 165,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 166,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 167,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 168,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 169,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 170,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 171,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 172,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 173,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 174,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 175,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 176,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 177,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 178,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 179,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 180,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 181,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 182,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 183,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 184,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 185,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 186,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 187,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 188,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 189,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 190,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 191,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 192,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 193,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 194,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 195,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 196,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 197,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 198,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 199,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 200,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 201,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 202,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 203,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 204,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 205,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 206,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 207,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 208,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 209,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 210,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 211,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 212,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 213,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 214,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 215,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 216,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 217,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 218,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 219,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 220,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 221,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 222,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 223,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 224,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 225,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 226,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 227,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 228,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 229,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 230,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 231,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 232,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 233,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 234,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 235,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 236,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 237,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 238,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 239,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 240,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 241,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 242,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 243,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 244,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 245,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 246,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 247,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 248,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 249,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 250,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 251,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 252,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 253,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 254,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 255,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 256,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 257,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 258,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 259,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 260,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 261,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 262,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 263,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 264,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 265,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 266,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 267,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 268,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 269,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 270,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 271,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 272,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 273,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 274,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 275,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 276,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 277,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 278,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 279,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 280,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 281,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 282,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 283,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 284,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 285,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 286,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 287,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 288,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 289,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 290,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 291,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 292,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 293,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 294,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 295,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 296,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 297,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 298,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 299,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 300,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 301,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 302,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 303,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 304,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 305,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 306,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 307,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 308,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 309,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 310,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 311,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 312,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 313,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 314,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 315,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 316,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 317,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 318,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 319,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 320,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 321,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 322,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 323,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 324,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 325,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 326,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 327,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 328,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 329,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 330,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 331,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 332,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 333,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 334,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 335,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 336,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 337,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 338,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 339,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 340,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 341,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 342,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 343,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 344,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 345,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 346,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 347,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 348,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 349,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 350,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 351,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 352,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 353,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 354,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 355,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 356,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 357,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 358,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 359,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 360,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 361,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 362,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 363,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 364,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 365,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 366,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 367,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 368,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 369,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 370,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 371,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 372,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 373,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 374,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 375,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 376,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 377,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 378,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 379,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 380,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 381,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 382,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 383,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 384,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 385,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 386,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 387,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 388,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 389,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 390,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 391,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 392,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 393,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 394,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 395,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 396,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 397,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 398,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 399,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 400,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 401,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 402,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 403,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 404,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 405,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 406,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 407,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 408,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 409,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 410,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 411,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 412,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 413,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 414,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 415,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 416,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 417,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 418,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 419,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 420,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 421,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 422,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 423,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 424,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 425,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 426,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 427,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 428,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 429,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 430,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 431,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 432,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 433,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 434,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 435,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 436,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 437,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 438,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 439,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 440,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 441,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 442,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 443,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 444,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 445,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 446,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 447,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 448,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 449,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 450,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 451,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 452,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 453,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 454,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 455,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 456,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 457,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 458,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 459,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 460,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 461,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 462,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 463,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 464,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 465,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 466,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 467,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 468,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 469,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 470,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 471,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 472,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 473,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 474,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 475,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 476,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 477,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 478,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 479,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 480,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 481,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 482,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 483,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 484,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 485,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 486,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 487,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 488,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 489,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 490,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 491,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 492,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 493,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 494,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 495,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 496,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 497,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 498,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 499,
+      "authors_valid": false,
+      "our_valid": false
+    },
+    {
+      "instance_id": 500,
+      "authors_valid": true,
+      "our_valid": true
+    },
+    {
+      "instance_id": 501,
+      "authors_valid": true,
+      "our_valid": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "per_set": {
+    "small": {
+      "label": "3 blocks",
+      "n": 100,
+      "authors_valid": 49,
+      "our_valid": 49,
+      "agreement": 100
+    },
+    "main": {
+      "label": "4-5 blocks",
+      "n": 500,
+      "authors_valid": 157,
+      "our_valid": 157,
+      "agreement": 500
+    }
+  },
+  "total": {
+    "n": 600,
+    "authors_valid": 206,
+    "our_valid": 206,
+    "agreement": 600
+  }
+}
