@@ -89,7 +89,18 @@ pip install -r requirements.txt
 cp .env.example .env          # OPENAI_API_KEY and VAL folder in .env
 ```
 
-`VAL` is the folder containing the compiled `validate` program.
+`VAL` is the folder containing the compiled `validate` program. We used **VAL Version 4**
+(the PDDL+ plan validation tool by Long, Howey, Cresswell and Fox), source downloaded from
+<https://github.com/KCL-Planning/VAL> and built on Ubuntu (WSL):
+
+```bash
+sudo apt install build-essential flex bison
+cd ~/VAL && make validate        # in the downloaded VAL source folder
+./validate                       # should print "VAL: The PDDL+ plan validation tool ... Version 4"
+```
+
+Then set `VAL=/home/<you>/VAL` in `.env`. To check that your VAL build gives the same verdicts as
+the authors', run `python part_A_baseline/reproduce_paper_gpt4.py` (should show 206/600, agreement 600/600).
 
 ## Commands, in order
 
@@ -113,12 +124,13 @@ bash run_set.sh main
 
 # 4. Tables and figure (also run automatically at the end of run_set.sh)
 python analysis/summarize.py
+
+# 5. Extra numbers in the paper (bootstrap intervals, fingerprint check, token split) - free
+python analysis/extra_checks.py
 ```
 
 - **If a run stops** (internet, sleep), run the same command again. Finished problems are saved
   and skipped, so it continues where it left off.
-- **To test on a few problems first:**
-  `python part_A_baseline/run_A.py --set small --seed 1 --ids 2 3 4`
 
 
 ## Measures (`analysis/summarize.py`)
